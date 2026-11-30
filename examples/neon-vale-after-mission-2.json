@@ -1,0 +1,85 @@
+{
+  "schema": "ara518.world.v1",
+  "exportedAt": "2026-11-30T12:00:00Z",
+  "world": {
+    "name": "Neon Vale",
+    "theme": "Cyberpunk · chuva ácida",
+    "prompt": "Uma cidade cyberpunk chuvosa com um mercado negro"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "type": "place",
+        "name": "Mercado das Sombras",
+        "x": 145,
+        "y": 114,
+        "status": "active",
+        "description": "Comércio clandestino"
+      },
+      {
+        "id": "n2",
+        "type": "place",
+        "name": "Distrito Submerso",
+        "x": 335,
+        "y": 72,
+        "status": "active",
+        "description": "Zona baixa · inundada"
+      },
+      {
+        "id": "n3",
+        "type": "place",
+        "name": "Ponte Vesper",
+        "x": 264,
+        "y": 207,
+        "status": "destroyed",
+        "description": "Travessia principal"
+      },
+      {
+        "id": "c1",
+        "type": "npc",
+        "name": "Yara Vex",
+        "x": 69,
+        "y": 206,
+        "status": "active",
+        "description": "Correio · leal a ninguém"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n1",
+        "to": "n3",
+        "label": "rota comercial"
+      },
+      {
+        "from": "n3",
+        "to": "n2",
+        "label": "travessia bloqueada"
+      }
+    ]
+  },
+  "missions": [
+    {
+      "id": "m3",
+      "title": "Água até o joelho",
+      "location": "Distrito Submerso",
+      "status": "Disponível",
+      "description": "Com a Ponte Vesper destruída, a rota direta está bloqueada. Encontre um caminho alternativo."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "text": "A Ponte Vesper foi destruída durante a missão 2. A travessia direta está bloqueada.",
+      "time": "agora",
+      "kind": "state"
+    }
+  ],
+  "events": [
+    {
+      "text": "Ponte Vesper destruída · rotas e missão 3 atualizadas",
+      "time": "agora",
+      "kind": "state"
+    }
+  ]
+}
